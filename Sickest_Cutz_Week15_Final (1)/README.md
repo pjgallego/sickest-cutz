@@ -1,0 +1,1 @@
+Sickest Cutz final website — six pages. Open index.html or deploy all files to GitHub Pages. Booking is a demonstration only. Bootstrap Icons requires internet. Existing evidence/pagespeed-mobile.png is from Week 15, not the revised site. Capture fresh W3C HTML/CSS, WAVE and responsive screenshots after deployment.
