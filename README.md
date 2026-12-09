@@ -1,2 +1,1 @@
-Sickest Cutz — deployment build
-Upload the extracted files and folders to the root of a public GitHub repository. Enable Pages from main / (root). The booking form is a local demo and prices are samples. Gallery and service photos are compressed WebP. Official validation, accessibility, performance and browser tests must be run after deployment. Add absolute og:url and og:image once the live URL is known.
+Sickest Cutz final website — six pages. Open index.html or deploy all files to GitHub Pages. Booking is a demonstration only. Bootstrap Icons requires internet. Existing evidence/pagespeed-mobile.png is from Week 15, not the revised site. Capture fresh W3C HTML/CSS, WAVE and responsive screenshots after deployment.
